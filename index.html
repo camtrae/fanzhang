@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fan Zhang - Homepage</title>
+  <meta name="description"
+    content="Fan Zhang, Ph.D. student at University of Leeds. Research on high-performance computing, ARM SME2, stencil computation, and large model compression.">
+  <meta name="keywords"
+    content="Fan Zhang, University of Leeds, HPC, ARM SME2, stencil computation, model compression, GPU performance modeling">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css"
+    integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
+  <script src="https://kit.fontawesome.com/a860a211d3.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="assets/css/font_sans_serif.css">
+  <link rel="stylesheet" href="assets/css/theme-luka.css">
+</head>
+
+<body class="theme-luka">
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="./">Home</a>
+      </div>
+      <div class="nav-right">
+        <button id="themeToggle" class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrapper">
+    <header class="sidebar">
+      <div class="profile-card">
+        <a class="image avatar">
+          <!-- TODO: 把你的头像放到 assets/img/avatar.jpg，然后改下面的 src -->
+          <img src="assets/img/personal_image.jpg" alt="Fan Zhang">
+        </a>
+
+        <h1 class="site-name">Fan Zhang</h1>
+        <p class="site-email">bsfm0759@leeds.ac.uk</p>
+
+        <div class="social-icons">
+          <a href="mailto:bsfm0759@leeds.ac.uk" title="Email"><i class="fa-solid fa-envelope"></i></a>
+          <!-- TODO: 替换为你的真实 Google Scholar 链接 -->
+          <a href="https://scholar.google.com/citations?hl=zh-CN&user=azW0eGgAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+          <!-- TODO: 替换为你的真实 GitHub 链接 -->
+          <a href="https://github.com/camtrae" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+
+        <!-- <div class="visitor-card">
+          <div class="visitor-card-title">Visitor Map</div>
+          <div class="visitor-card-body">
+            TODO: 替换为你的 ClustrMaps widget
+            Replace this card with your own ClustrMaps image or analytics widget.
+          </div>
+        </div> -->
+      </div>
+    </header>
+
+    <section class="content">
+
+      <!-- ==================== About Me ==================== -->
+      <div class="section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-body">
+          <p>I am <strong>Fan Zhang (张帆)</strong>, a first-year Ph.D. student in the School of Computing at the
+            <strong>University of Leeds</strong>, advised by <a
+              href="https://summerspringwei.github.io/chunweixia.github.io/" target="_blank" rel="noopener">Dr. Chunwei
+              Xia</a> and <a href="https://zwang4.github.io/" target="_blank" rel="noopener">Prof. Zheng Wang</a>. My
+            research focuses on <strong>high-performance computing</strong>, <strong>compilers</strong> and
+            <strong>performance optimisation</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- ==================== Education ==================== -->
+      <div class="section" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="section-body">
+          <div class="card">
+            <div class="experience-item">
+              <img src="assets/img/Leeds.png" alt="University of Leeds" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title"><strong>University of Leeds</strong></p>
+                <p class="exp-detail">Ph.D. in Computer Science · Advisor: Dr Chunwei Xia, Prof. Zheng Wang</p>
+                <p class="exp-period">Oct 2026 – Present</p>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="experience-item">
+              <img src="assets/img/XJTU.webp" alt="Xi'an Jiaotong University" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title"><strong>Xi'an Jiaotong University</strong></p>
+                <p class="exp-detail">M.Sc. in High-Performance Computing</p>
+                <p class="exp-period">Sep 2022 – Jun 2025</p>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="card">
+            <div class="experience-item">
+              <img src="assets/img/ZZU.png" alt="Zhengzhou University" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title"><strong>Zhengzhou University</strong></p>
+                <p class="exp-detail">B.Sc. in Computer Science &amp; Technology</p>
+                <p class="exp-period">Sep 2018 – Jun 2022</p>
+              </div>
+            </div>
+          </div> -->
+        </div>
+      </div>
+
+      <!-- ==================== Publications ==================== -->
+      <div class="section" id="publications">
+        <h2 class="section-title">Publications</h2>
+        <div class="section-body">
+          <div class="publications">
+            <ol class="bibliography">
+              <li>
+                <div class="pub-row">
+                  <div class="pub-content">
+                    <div class="title">ZAStencil: Cost-Guided Stencil Mapping on Arm SME2</div>
+                    <div class="author"><strong>Fan Zhang</strong>, Chunwei Xia, Vasilios Kelefouras, Chenxi Wang, Zheng Wang</div>
+                    <div class="periodical"><em><strong>PPoPP 2027</strong></em> <strong>(CCF A)</strong> · ACM SIGPLAN Annual Symposium on Principles and
+                      Practice of Parallel Programming</div>
+                    <div class="ae-badges" style="display:flex;gap:6px;margin:4px 0 6px">
+                      <a href="https://doi.org/10.5281/zenodo.24069432" target="_blank" rel="noopener" style="display:flex"><img src="assets/img/artifacts_available.png" alt="Artifacts Available" title="Artifacts Available" width="40" height="40"></a>
+                      <img src="assets/img/artifacts_evaluated_reusable.png" alt="Artifacts Evaluated – Reusable" title="Artifacts Evaluated – Reusable" width="40" height="40">
+                      <img src="assets/img/results_reproduced.png" alt="Results Reproduced" title="Results Reproduced" width="40" height="40">
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="pub-row">
+                  <div class="pub-content">
+                    <div class="title">ATP: Achieving Throughput Peak for DNN Training via Smart GPU Memory Management
+                    </div>
+                    <div class="author">Weiduo Chen, Xiaoshe Dong, <strong>Fan Zhang</strong>, Bowen Li, Yufei Wang, Qiang Wang</div>
+                    <div class="periodical"><em><strong>ACM TACO 2025</strong></em> <strong>(CCF A)</strong> · ACM Transactions on Architecture and
+                      Code Optimization</div>
+                    <div class="links">
+                      <a href="https://doi.org/10.1145/3701996" target="_blank" rel="noopener">Paper</a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Experience ==================== -->
+      <div class="section" id="experience">
+        <h2 class="section-title">Experience</h2>
+        <div class="section-body">
+          <div class="card timeline-item">
+            <div class="experience-item">
+              <img src="assets/img/HKUST(GZ).webp" alt="HKUST(GZ)" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title"><strong>HKUST(GZ)</strong></p>
+                <p class="exp-detail">Research Assistant · Large Language Model Compression</p>
+                <p class="exp-detail">SVD-based low-rank decomposition for compressing Qwen-VL and GLM-4V multimodal
+                  model parameters while preserving inference quality.</p>
+                <p class="exp-period">May 2025 – Dec 2025</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card timeline-item">
+            <div class="experience-item">
+              <img src="assets/img/Tencent.jpg" alt="Tencent" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title"><strong>Tencent</strong></p>
+                <p class="exp-detail">Summer Intern · Prompt Compression for LLMs</p>
+                <p class="exp-detail">Developed BERT-based prompt compression model, achieving 70% compression rate.
+                  Optimized with FasterTransformer, achieving 1.6× speedup.</p>
+                <p class="exp-period">Jun 2024 – Sep 2024</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card timeline-item">
+            <div class="experience-item">
+              <img src="assets/img/Huawei.jpg" alt="Huawei" class="institution-logo">
+              <div class="experience-content">
+                <p class="exp-title"><strong>Huawei</strong></p>
+                <p class="exp-detail">Summer Intern · HarmonyOS Elite Program</p>
+                <p class="exp-detail">Designed and implemented firmware upgrade function for Huawei Watch GT4, enabling
+                  modular addition or replacement based on package content.</p>
+                <p class="exp-period">Jun 2023 – Sep 2023</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <script src="assets/js/scale.fix.js"></script>
+    <script>
+      (function () {
+        const themeToggle = document.getElementById('themeToggle');
+        const icon = themeToggle.querySelector('i');
+
+        function setTheme(isDark) {
+          document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+          icon.classList.toggle('fa-sun', isDark);
+          icon.classList.toggle('fa-moon', !isDark);
+          localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        }
+
+        const savedTheme = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        setTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
+
+        themeToggle.addEventListener('click', function () {
+          const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+          setTheme(!isDark);
+        });
+
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.1 });
+
+          document.querySelectorAll('.section').forEach(function (el) {
+            observer.observe(el);
+          });
+        } else {
+          document.querySelectorAll('.section').forEach(function (el) {
+            el.classList.add('visible');
+          });
+        }
+      })();
+    </script>
+</body>
+
+</html>
